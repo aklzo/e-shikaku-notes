@@ -1,0 +1,48 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# --- Virtual env ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# --- PyTorch / ML artifacts ---
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# --- Data / outputs ---
+data/**
+!data/.gitkeep
+outputs/**
+!outputs/.gitkeep
+
+# --- Logs ---
+*.log
+logs/
+wandb/
+mlruns/
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Coverage / test ---
+.coverage
+htmlcov/
+.pytest_cache/

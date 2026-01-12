@@ -1,0 +1,15 @@
+# Debug configuration (template)
+seed: 123
+batch_size: 16
+learning_rate: 0.01
+num_epochs: 1
+
+model:
+  name: mlp
+  input_dim: 784
+  hidden_dim: 64
+  num_classes: 10
+
+optimizer:
+  name: sgd
+  weight_decay: 0.0
